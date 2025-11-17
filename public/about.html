@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        /* Navbar */
+        nav {
+            background: #333;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Header */
+        .header {
+            padding: 80px 20px;
+            background: linear-gradient(to right, #283e51, #4b79a1);
+            color: white;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        /* About Section */
+        .about-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .about-container h2 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .about-container p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Team section */
+        .team {
+            margin-top: 40px;
+        }
+
+        .team h3 {
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+
+        .team-members {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .member {
+            flex: 1 1 250px;
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.05);
+        }
+
+        .member img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #333;
+            text-align: center;
+            color: white;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">My Website</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="header">
+        <h1>About Us</h1>
+        <p>Learn more about our mission, values, and team.</p>
+    </header>
+
+    <div class="about-container">
+        <h2>Who We Are</h2>
+        <p>
+            We are a passionate team dedicated to creating meaningful digital experiences. 
+            Our goal is to deliver high-quality services, build strong relationships,
+            and bring creative ideas to life.
+        </p>
+
+        <p>
+            We believe in innovation, teamwork, and making a positive impact for our users 
+            and clients around the world.
+        </p>
+
+        <div class="team">
+            <h3>Our Team</h3>
+            <div class="team-members">
+                <div class="member">
+                    <img src="https://via.placeholder.com/80" alt="Member">
+                    <h4>John Doe</h4>
+                    <p>Founder & CEO</p>
+                </div>
+
+                <div class="member">
+                    <img src="https://via.placeholder.com/80" alt="Member">
+                    <h4>Sarah Smith</h4>
+                    <p>Lead Designer</p>
+                </div>
+
+                <div class="member">
+                    <img src="https://via.placeholder.com/80" alt="Member">
+                    <h4>Michael Lee</h4>
+                    <p>Full-Stack Developer</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 MyWebsite. All rights reserved.
+    </footer>
+
+</body>
+</html>

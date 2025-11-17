@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name" : "Iphone",
+        "price":100,
+        "qty":100
+    }
+    ,{
+        "id": 2,
+        "name" : "Vivo",
+        "price":100,
+        "qty":100
+    }
+    ,{
+        "id": 3,
+        "name" : "Oppop",
+        "price":100,
+        "qty":100
+    }
+]

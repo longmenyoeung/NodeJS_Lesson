@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f5f7;
+        }
+
+        /* Navbar */
+        nav {
+            background: #333;
+            padding: 15px 25px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+
+        /* Header */
+        .header {
+            padding: 70px 20px;
+            text-align: center;
+            background: linear-gradient(to right, #283e51, #4b79a1);
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        /* Services Container */
+        .services-container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform .3s, box-shadow .3s;
+        }
+
+        .service-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .service-box h3 {
+            margin-top: 15px;
+            font-size: 1.5em;
+        }
+
+        .service-box p {
+            font-size: 1.1em;
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
+        .icon {
+            font-size: 50px;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">My Website</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="header">
+        <h1>Our Services</h1>
+        <p>We provide high-quality services to help you succeed.</p>
+    </section>
+
+    <!-- Services Section -->
+    <div class="services-container">
+
+        <div class="service-box">
+            <div class="icon">💻</div>
+            <h3>Web Development</h3>
+            <p>We build fast, responsive, and modern websites tailored to your business needs.</p>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">🎨</div>
+            <h3>UI / UX Design</h3>
+            <p>Beautiful, user-friendly interfaces that give users the best experience.</p>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">📱</div>
+            <h3>Mobile App Development</h3>
+            <p>Custom mobile applications for Android and iOS with clean and modern design.</p>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">⚙️</div>
+            <h3>Software Solutions</h3>
+            <p>We create custom software to solve complex business problems.</p>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">📈</div>
+            <h3>SEO & Marketing</h3>
+            <p>Boost your visibility and grow your brand with our marketing strategies.</p>
+        </div>
+
+        <div class="service-box">
+            <div class="icon">🔒</div>
+            <h3>Cyber Security</h3>
+            <p>Protect your business with our advanced security monitoring and solutions.</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 MyWebsite. All rights reserved.
+    </footer>
+
+</body>
+</html>
